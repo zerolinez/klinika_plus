@@ -1,0 +1,321 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мобильная верстка</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+    <header>
+        <section class="banner">
+            <p>Имеются противопоказания, необходимо проконсультироваться со специалистом 18+</p>
+        </section>
+        <section class="menu">
+            <img src="img/logo.svg" alt="logo" class="logo">
+            <div class="nav_menu">
+                <a href="#services">Услуги</a>
+                <a href="#phases">Этапы лечения</a>
+                <a href="#about">О нас</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <div class="menu_desc">
+                <a href="tel:+79061800041" >8 (906) 180-00-41</a>
+                <p class="desc">Работаем 24/7</p>
+            </div>
+            <div class="bburg">
+            <a href="#modal"><button class="pc_menu">Заказать звонок</button></a>
+            <div id="modal" class="modal">
+            <div class="modal-content">
+                <a href="#" class="close">Х</a>
+                <h2>Заказать звонок</h2>
+                <p>Просто оставьте заявку и мы вам перезвоним в ближайшее время</p>
+                <input type="text" placeholder="Ваше имя" class="p1">
+                <input type="text" placeholder="+7 999-999-99-99" class="p2">
+                <button>Отправить</button>
+            </div>
+</div>
+            <input type="checkbox" id="burger-toggle" class="burger-toggle">
+            <label for="burger-toggle" class="burger">
+                <img src="img/burger_menu.png" alt="">
+            </label>
+            </div>
+                <div class="mobile-menu">
+                <nav class="nav_mobile">
+                    <a href="#services">Услуги</a>
+                    <a href="#phases">Этапы лечения</a>
+                    <a href="#about">О нас</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="#contacts">Контакты</a>
+                </nav>
+                <div class="contact_mobile">
+                    <a class="num_mobile" href="tel:+79061800041">8 (906) 180-00-41</a>
+                    <p class="desc_mobile">Работаем 24/7</p>
+                    <button class="mobile_button">Заказать звонок</button>
+                </div>
+            </div>
+        </section>
+    </header>
+    <section class="poster">
+        <div class="back">
+            <div class="poster_text">
+                <h1>Срочный вызов <br> врача-нарколога</h1>
+                <ul class="poster_list">
+                    <li class="check_list">Сохраняем анонимность, не требуем паспорт и не ставим на учёт</li>
+                    <li class="check_list">Помощь квалифицированного врача на дому</li>
+                    <li class="check_list">Приедем на адрес за 20 минут</li>
+                    <li class="check_list">Первичная консультация - бесплатно</li>
+                </ul>
+                <button class="get_help">Получить помощь</button>
+                <button class="get_call">Заказать звонок</button>
+            </div>
+            <img src="img/banner_2.png" class="banner_2" alt="">
+            <img src="img/banner2.png" class="banner2" alt="">
+            <img src="img/person.png" alt="" class="person">
+        </div>
+    </section>
+    <section class="services">
+        <h3 class="h_services">Наши услуги</h3>
+        <div class="our_services">
+            <div class="all_services">
+                <img class="mobile_img" src="img/1_mobile.png" alt=""> 
+                <img class="pc_img" src="img/1.png" alt=""> 
+                <p class="p_header">Стандартная терапия</p>
+                <p class="s_desk">Для облегчения похмельного синдрома и прерывания запоя. А также при алкогольном отравлении</p>
+                <div class="services_price">
+                    <p class="price">от 2400 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+            <div class="all_services">
+                <img class="mobile_img" src="img/2_mobile.png" alt="">
+                <img class="pc_img" src="img/2.png" alt=""> 
+                <p class="p_header">Усиленная терапия</p>
+                <p class="s_desk">Рекомендуется для облегчения похмелья и прерывания запоев длительностью до недели</p>
+                <div class="services_price">
+                    <p class="price">от 5800 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+            <div class="all_services">
+                <img class="mobile_img" src="img/3_mobile.png" alt="">
+                <img class="pc_img" src="img/3.png" alt=""> 
+                <p class="p_header">Восстановление+</p>
+                <p class="s_desk">Для облегчения похмельного синдрома и прерывания запоя. А также при алкогольном отравлении</p>
+                <div class="services_price">
+                    <p class="price">от 15 800 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+            <div class="all_services">
+                <img class="mobile_img" src="img/4_mobile.png" alt="">
+                <img class="pc_img" src="img/4.png" alt=""> 
+                <p class="p_header">Максимальная терапия</p>
+                <p class="s_desk">Для облегчения похмельного синдрома и прерывания запоя. А также при алкогольном отравлении</p>
+                <div class="services_price">
+                    <p class="price">от 18 800 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+            <div class="all_services">
+                <img class="mobile_img" src="img/5_mobile.png" alt="">
+                <img class="pc_img" src="img/5.png" alt=""> 
+                <p class="p_header">Кодирование+</p>
+                <p class="s_desk">Для облегчения похмельного синдрома и прерывания запоя. А также при алкогольном отравлении</p>
+                <div class="services_price">
+                    <p class="price">от 3200 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+            <div class="all_services">
+                <img class="mobile_img" src="img/6_mobile.png" alt="">
+                <img class="pc_img" src="img/6.png" alt=""> 
+                <p class="p_header">Выезд нарколога на дом</p>
+                <p class="s_desk">Для облегчения похмельного синдрома и прерывания запоя. А также при алкогольном отравлении</p>
+                <div class="services_price">
+                    <p class="price">от 3500 ₽</p>
+                    <button class="start">Начать лечение</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="phases">
+        <p class="p_phases">Этапы лечения</p>
+        <div class="mobile_phases">
+            <div class="div_phases">
+                <img src="img/11.png" alt="">
+                <div>   
+                    <p class="phases_disc">Диагностика состояния</p>
+                </div>
+                <p class="num">01</p>
+            </div>
+            <div class="div_phases">
+                <img src="img/22.png" alt="">
+                <div>   
+                    <p class="phases_disc">Составление плана лечения</p>
+                </div>
+                <p class="num">02</p>
+            </div>
+            <div class="div_phases">
+                <img src="img/33.png" alt="">
+                <div>   
+                    <p class="phases_disc">Снятие симптомов</p>
+                </div>
+                <p class="num">03</p>
+            </div>
+            <div class="div_phases">
+                <img src="img/44.png" alt="">
+                <div>   
+                    <p class="phases_disc">Восстановление организма</p>
+                </div>
+                <p class="num">04</p>
+            </div>
+            <div class="div_phases">
+                <img src="img/55.png" alt="">
+                <div>   
+                    <p class="phases_disc">Бесплатные консультации </p>
+                </div>
+                <p class="num">05</p>
+            </div>
+        </div>
+        <div class="pc_phases">
+            <div class="pc_div">
+                <p class="pc_num">01</p>
+                <div class="lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="pc_phases_desc">
+                    <img src="img/11.png" alt="">
+                    <p class="pc_p_desc">Диагностика состояния</p>
+                </div>
+            </div>
+            <div class="pc_div">
+                <p class="pc_num">02</p>
+                <div class="lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="pc_phases_desc">
+                    <img src="img/22.png" alt="">
+                    <p class="pc_p_desc">Составление плана лечения</p>
+                </div>
+            </div>
+            <div class="pc_div">
+                <p class="pc_num">03</p>
+                <div class="lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="pc_phases_desc">
+                    <img src="img/33.png" alt="">
+                    <p class="pc_p_desc">Снятие симптомов</p>
+                </div>
+            </div>
+            <div class="pc_div">
+                <p class="pc_num">04</p>
+                <div class="lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="pc_phases_desc">
+                    <img src="img/44.png" alt="">
+                    <p class="pc_p_desc">Восстановление организма</p>
+                </div>
+            </div>
+            <div class="pc_div">
+                <p class="pc_num">05</p>
+                <div class="lines">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                </div>
+                <div class="pc_phases_desc">
+                    <img src="img/55.png" alt="">
+                    <p class="pc_p_desc">Бесплатные консультации </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <selection class="about_mobile">
+        <div class="about_clinic">
+            <img class="about_img" src="img/Rectangle 23.png" alt="">
+            <p class="p_about">О клинике</p>
+            <p class="about_desc">Наши квалифицированные врачи и наркологи предлагают широкий спектр наркологических услуг, включая стационарное лечение, кодирование, и многие другие виды лечения. 
+                Мы заботимся о каждом пациенте и гарантируем высокое качество нашей работы. Не стесняйтесь обращаться к нам в любое время, мы всегда готовы оказать наркологическую помощь.</p>
+        <div class="about_l">
+            <div class="sp_block">
+                <img src="img/gr1.png" alt="" class="rec_ab">
+                <p class="about_p_desc">Квалифицированные врачи-наркологи</p>
+            </div>
+            <div class="sp_block">
+                <img src="img/gr2.png" alt="" class="rec_ab">
+                <p class="about_p_desc">Находим решение даже в сложных ситуациях</p>
+            </div>
+            <div class="sp_block">
+                <img src="img/gr3.png" alt="" class="rec_ab">
+                <p class="about_p_desc">Используем импортные проверенные препараты</p>
+            </div>
+            <div class="sp_block">
+                <img src="img/gr4.png" alt="" class="rec_ab">
+                <p class="about_p_desc"><nobr>Лицензия Л041-01177-91/00561129</nobr></p>
+            </div>
+        </div>
+        <div class="line3"></div>
+        <div class="license">
+            <p class="p_license">Имеем все необходимые документы для предоставления медицинских услуг:</p>
+            <img src="img/li1.png" class="license_img" alt="">
+        </div>
+        </div>
+    </selection>
+    <selection class="pc_about_clinic">
+        <div class="wrapper">
+        <div class="pc_about">
+            <div class="pc_about2">
+                <p class="pc_p_about">О клинике</p>
+                <p class="pc_desc_about">Наши квалифицированные врачи и наркологи предлагают широкий спектр наркологических услуг, включая стационарное лечение, кодирование, и многие другие виды лечения. 
+                    Мы заботимся о каждом пациенте и гарантируем высокое качество нашей работы. Не стесняйтесь обращаться к нам в любое время, мы всегда готовы оказать наркологическую помощь.</p>
+                <div class="pc_sp">
+                <div class="list">
+                    <img src="img/gr1.png" alt=""><span class="im1">Квалифицированные врачи-наркологи</span><br>
+                    <img src="img/gr2.png" alt=""><span class="im2">Находим решение даже в сложных ситуациях</span><br>
+                    <img src="img/gr3.png" alt=""><span class="im3">Используем импортные проверенные препараты</span><br>
+                    <img src="img/gr4.png" alt=""><span class="im4">Лицензия Л041-01177-91/00561129</span>
+                </div>
+                    
+                </div>
+            </div>
+            <img src="img/Rectangle 23.png" class="pc_img_about">
+            <div class="clinic_wh">
+                <div class="clinic_bl_1"><img src="img/Vector 12.svg" alt=""></div>
+                <div class="clinic_bl_2"><img src="img/Vector 12 (1).svg" alt=""></div>
+            </div>
+        </div>
+        <div class="line4"></div>
+        <p class="pc_license">Имеем все необходимые документы для предоставления медицинских услуг:</p>
+        <div class="pc_alllicense">
+            <div class="license-item">
+                <img src="img/li1.png" alt="">
+                <div class="hover-circle">+</div>
+            </div>
+            <div class="license-item">
+                <img src="img/li2.png" alt="">
+                <div class="hover-circle">+</div>
+            </div>
+            <div class="license-item">
+                <img src="img/li3.png" alt="">
+                <div class="hover-circle">+</div>
+            </div>
+            <div class="license-item">
+                <img src="img/li4.png" alt="">
+                <div class="hover-circle">+</div>
+            </div>
+            </div>
+        </div>
+    </selection>
+    </body>
+    </html>
+
+
